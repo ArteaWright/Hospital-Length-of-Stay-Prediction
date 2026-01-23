@@ -121,6 +121,27 @@ This work is best viewed as a **decision‑support capability** and a way to com
 
 ## Running the Analysis
 
+You can run this analysis using either a standard Python environment or a Conda-based setup (Anaconda or Miniconda).
+
+### Option 1: Using Conda (Recommended)
+```bash
+# Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+
+# Create a new conda environment
+conda create -n hospital-los python=3.9
+conda activate hospital-los
+```
+
+### Option 2:
+# Install dependencies
+pip install -r requirements.txt
+
+# Launch the notebook
+jupyter notebook
+
+
 ```bash
 # Clone the repository
 git clone https://github.com/your-username/your-repo-name.git
@@ -131,7 +152,6 @@ pip install -r requirements.txt
 # Launch the notebook
 jupyter notebook
 ```
-
 ---
 
 ## Limitations and Responsible Use
